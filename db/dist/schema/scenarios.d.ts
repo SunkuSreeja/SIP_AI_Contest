@@ -1,0 +1,244 @@
+import { z } from "zod/v4";
+export declare const scenariosTable: import("drizzle-orm/pg-core").PgTableWithColumns<{
+    name: "market_scenarios";
+    schema: undefined;
+    columns: {
+        id: import("drizzle-orm/pg-core").PgColumn<{
+            name: "id";
+            tableName: "market_scenarios";
+            dataType: "number";
+            columnType: "PgSerial";
+            data: number;
+            driverParam: number;
+            notNull: true;
+            hasDefault: true;
+            isPrimaryKey: true;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: undefined;
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        title: import("drizzle-orm/pg-core").PgColumn<{
+            name: "title";
+            tableName: "market_scenarios";
+            dataType: "string";
+            columnType: "PgText";
+            data: string;
+            driverParam: string;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: [string, ...string[]];
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        year: import("drizzle-orm/pg-core").PgColumn<{
+            name: "year";
+            tableName: "market_scenarios";
+            dataType: "number";
+            columnType: "PgInteger";
+            data: number;
+            driverParam: string | number;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: undefined;
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        category: import("drizzle-orm/pg-core").PgColumn<{
+            name: "category";
+            tableName: "market_scenarios";
+            dataType: "string";
+            columnType: "PgText";
+            data: string;
+            driverParam: string;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: [string, ...string[]];
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        description: import("drizzle-orm/pg-core").PgColumn<{
+            name: "description";
+            tableName: "market_scenarios";
+            dataType: "string";
+            columnType: "PgText";
+            data: string;
+            driverParam: string;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: [string, ...string[]];
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        peakDropPercent: import("drizzle-orm/pg-core").PgColumn<{
+            name: "peak_drop_percent";
+            tableName: "market_scenarios";
+            dataType: "number";
+            columnType: "PgReal";
+            data: number;
+            driverParam: string | number;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: undefined;
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        recoveryMonths: import("drizzle-orm/pg-core").PgColumn<{
+            name: "recovery_months";
+            tableName: "market_scenarios";
+            dataType: "number";
+            columnType: "PgInteger";
+            data: number;
+            driverParam: string | number;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: undefined;
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        emotionalTheme: import("drizzle-orm/pg-core").PgColumn<{
+            name: "emotional_theme";
+            tableName: "market_scenarios";
+            dataType: "string";
+            columnType: "PgText";
+            data: string;
+            driverParam: string;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: [string, ...string[]];
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        timeline: import("drizzle-orm/pg-core").PgColumn<{
+            name: "timeline";
+            tableName: "market_scenarios";
+            dataType: "json";
+            columnType: "PgJsonb";
+            data: {
+                month: string;
+                event: string;
+                marketMove: number;
+                emotion: string;
+            }[];
+            driverParam: unknown;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: undefined;
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {
+            $type: {
+                month: string;
+                event: string;
+                marketMove: number;
+                emotion: string;
+            }[];
+        }>;
+        smartInvestorLesson: import("drizzle-orm/pg-core").PgColumn<{
+            name: "smart_investor_lesson";
+            tableName: "market_scenarios";
+            dataType: "string";
+            columnType: "PgText";
+            data: string;
+            driverParam: string;
+            notNull: true;
+            hasDefault: false;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: [string, ...string[]];
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+        createdAt: import("drizzle-orm/pg-core").PgColumn<{
+            name: "created_at";
+            tableName: "market_scenarios";
+            dataType: "date";
+            columnType: "PgTimestamp";
+            data: Date;
+            driverParam: string;
+            notNull: true;
+            hasDefault: true;
+            isPrimaryKey: false;
+            isAutoincrement: false;
+            hasRuntimeDefault: false;
+            enumValues: undefined;
+            baseColumn: never;
+            identity: undefined;
+            generated: undefined;
+        }, {}, {}>;
+    };
+    dialect: "pg";
+}>;
+export declare const insertScenarioSchema: z.ZodObject<{
+    title: z.ZodString;
+    year: z.ZodInt;
+    category: z.ZodString;
+    description: z.ZodString;
+    peakDropPercent: z.ZodNumber;
+    recoveryMonths: z.ZodInt;
+    emotionalTheme: z.ZodString;
+    timeline: z.ZodType<{
+        month: string;
+        event: string;
+        marketMove: number;
+        emotion: string;
+    }[], {
+        month: string;
+        event: string;
+        marketMove: number;
+        emotion: string;
+    }[], z.core.$ZodTypeInternals<{
+        month: string;
+        event: string;
+        marketMove: number;
+        emotion: string;
+    }[], {
+        month: string;
+        event: string;
+        marketMove: number;
+        emotion: string;
+    }[]>>;
+    smartInvestorLesson: z.ZodString;
+}, {
+    out: {};
+    in: {};
+}>;
+export type MarketScenario = typeof scenariosTable.$inferSelect;
+export type InsertMarketScenario = z.infer<typeof insertScenarioSchema>;
+//# sourceMappingURL=scenarios.d.ts.map
